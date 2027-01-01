@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://heyeqi516-web.github.io/ledgerlens-site/sitemap.xml

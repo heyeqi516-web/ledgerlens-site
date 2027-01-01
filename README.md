@@ -40,9 +40,15 @@ python -m http.server 8765 --bind 127.0.0.1
 - **首次联网选择**：首次打开可选择推荐设置（开启品牌图标、搜图、自动更新、法币报价）；在线助手与币价另选，全部可选且可在设置里更改。隐私页标注更新于 2027 年 1 月 1 日。若以后应用行为变化，请同步修改 `index.html` 与 `privacy.html`，不要只改单页。
 - **未使用的营销元素**：没有虚构用户评价、评分、下载量、媒体背书或“已通过某种认证”等说法；没有自动播放的轮播。
 
-## 上线前
+## 线上部署
 
-1. **域名与分享卡片**：目前没有正式域名，所以 `index.html` 的 `og:image` / `twitter:image` 使用相对路径 `assets/images/og-cover.png`。绑定域名后，把这两处改成绝对地址，例如 `https://你的域名/assets/images/og-cover.png`，并补充 `<link rel="canonical">`、`og:url`。
+站点已发布到 GitHub Pages：<https://heyeqi516-web.github.io/ledgerlens-site/>（源码仓库 <https://github.com/heyeqi516-web/ledgerlens-site>）。`main` 分支根目录即发布目录，`.nojekyll` 让 GitHub 按静态文件原样提供；推送到 `main` 后会自动重新发布。站点没有购买自定义域名，公网地址是 GitHub Pages 提供的 HTTPS 子路径，所有站内资源和脚本都使用相对路径，因此子路径部署正常。
+
+分享卡片、canonical 和 sitemap 已指向这个线上地址。如果以后绑定自定义域名，请同步替换 `index.html`、`privacy.html` 的 canonical / `og:url` / `og:image` / `twitter:image`，以及 `robots.txt` 和 `sitemap.xml` 中的域名，再在仓库 Settings → Pages 里配置 Custom domain 并强制 HTTPS。
+
+上线后的检查与注意事项：
+
+1. **域名与分享卡片**：当前没有正式域名，页面使用 GitHub Pages 的 HTTPS 地址及对应的绝对分享图地址。
 2. **HTTPS 与主机设置**：启用 HTTPS；确认静态主机把 `.woff2` 当作字体、`.webp` 当作图片、`.apk` 当作下载流返回。无需重写规则，所有链接都是静态相对路径。
 3. **下载验证**：部署后用 `curl`/浏览器确认 `assets/downloads/Ledgerlens-1.1.2.apk` 可下载且大小、SHA-256 一致。大型 APK 若走 CDN，请设置合理的对象缓存与分片下载支持，不要开启会改写文件的“优化”。
 4. **统计与隐私口径**：页面页脚写明“本网站不使用统计、广告或第三方字体请求”。如果上线后加入统计或第三方嵌入，必须同步修改页脚和隐私说明。

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>隐私说明 — Ledgerlens</title>
-  <meta name="description" content="Ledgerlens 1.1.2 隐私说明：账本留在应用私有目录，首次打开自己选择联网服务；逐项说明语音、图片、账本助手、可选联网、系统权限与数据管理方式。">
+  <meta name="description" content="Ledgerlens 1.1.3 隐私说明：账本留在应用私有目录，首次打开自己选择联网服务；逐项说明消息通知、语音、图片、账本助手、可选联网、系统权限与数据管理方式。">
   <meta name="theme-color" content="#F5EEE3">
   <meta name="color-scheme" content="light">
   <meta name="application-name" content="Ledgerlens">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:site_name" content="Ledgerlens">
   <meta property="og:title" content="隐私说明 — Ledgerlens">
-  <meta property="og:description" content="Ledgerlens 1.1.2 隐私说明：账本留在应用私有目录，联网服务由你逐项选择。">
+  <meta property="og:description" content="Ledgerlens 1.1.3 隐私说明：账本留在应用私有目录，消息通知在本机处理，联网服务由你逐项选择。">
   <meta property="og:url" content="https://heyeqi516-web.github.io/ledgerlens-site/privacy.html">
   <meta property="og:image" content="https://heyeqi516-web.github.io/ledgerlens-site/assets/images/og-cover.png">
   <link rel="preload" href="assets/fonts/NotoSerifSC.woff2" as="font" type="font/woff2" crossorigin>
@@ -72,8 +72,8 @@
         <a href="index.html#tour">翻一翻 <span>小票、日历、报告与钱包</span></a>
         <a href="index.html#details">小细节 <span>外币账单、预算与备份</span></a>
         <a href="index.html#privacy">隐私 <span>你的账，留在你的手机里</span></a>
-        <a href="index.html#updates">更新 <span>1.1.2 的新变化</span></a>
-        <a class="btn btn--dark mobile-download" href="index.html#download">下载 Ledgerlens 1.1.2 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"></use></svg></a>
+        <a href="index.html#updates">更新 <span>1.1.3 的新变化</span></a>
+        <a class="btn btn--dark mobile-download" href="index.html#download">下载 Ledgerlens 1.1.3 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"></use></svg></a>
       </nav>
     </div>
   </header>
@@ -103,9 +103,9 @@
         </a>
         <p class="eyebrow legal-eyebrow">隐私说明</p>
         <h1>不需要账号，<br><span class="legal-title-tail">账本留在你手里。</span></h1>
-        <p class="legal-meta">适用于 Ledgerlens 1.1.2 · Android 7.0 及以上<br>更新于 2027 年 1 月 1 日</p>
+        <p class="legal-meta">适用于 Ledgerlens 1.1.3 · Android 7.0 及以上<br>更新于 2027 年 1 月 1 日</p>
 
-        <p class="legal-lead">这份说明介绍 Ledgerlens 1.1.2 如何处理你的账本与数据。内容依据该版本的上游隐私说明、应用清单和公开源代码整理；如果应用内说明与这里不一致，请以你安装版本的应用内说明为准。</p>
+        <p class="legal-lead">这份说明介绍 Ledgerlens 1.1.3 如何处理你的账本与数据。内容依据该版本的上游隐私说明、应用清单和公开源代码整理；如果应用内说明与这里不一致，请以你安装版本的应用内说明为准。</p>
 
         <div class="legal-summary" aria-label="隐私要点">
           <div class="legal-pill">
@@ -118,14 +118,14 @@
           </div>
           <div class="legal-pill">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"></use></svg>
-            <div><strong>本机优先</strong><span>语音和图片默认在本机识别整理。</span></div>
+            <div><strong>本机优先</strong><span>消息通知、语音与图片都在本机优先处理。</span></div>
           </div>
         </div>
 
         <h2 id="local">1. 账本默认留在本机</h2>
         <p>你的账本保存在设备的应用私有目录。Ledgerlens 不要求注册账号，也没有开发者提供的云端账本同步服务。记录、查看报告、整理钱包等核心功能都可以在离线状态下使用。</p>
         <p>首次打开时，应用会请你选择麦克风、通知和联网服务。你可以选择「离线使用」或直接关闭窗口，这时不会开启联网。只有确认推荐设置后，品牌图标（仅 Wi-Fi 下载）、搜图、自动检查更新和法币报价才会开启；在线助手和币价需要另选，之后都可在「设置 → 联网」中调整。</p>
-        <p>Android 的应用数据备份已关闭。日常使用的账本文件、手动导出的 JSON 都是明文，换机、重置或卸载之前请自行导出备份。</p>
+        <p>Android 的应用数据备份已关闭。日常使用的账本文件和手动导出的 JSON 都是明文，换机、重置或卸载之前请自行导出备份。</p>
         <div class="legal-note"><strong>隐藏金额不等于加密，应用锁也不会加密账本。</strong>“隐藏金额”只改变屏幕上的显示方式；应用锁使用系统身份验证，启用后会屏蔽截屏、遮住桌面金额，并让提醒不显示账单内容。本机恢复点则用 AES-256-GCM 加密，密钥由 Android Keystore 管理；卸载或清除应用数据会丢失密钥，不能用来换机。升级时会在本机迁移旧恢复点，无法验证的文件保留原样。</div>
 
         <h2 id="optional">2. 哪些功能会联网</h2>
@@ -138,24 +138,25 @@
             <tbody>
               <tr><th scope="row">品牌图标与搜图</th><td>开启自动下载或手动搜索时</td><td>下载公开目录、品牌文件或网站图标；手动搜索会发送查询词或域名。服务方可以看到所请求的资源与网络地址。关闭自动下载后仍可使用本机缓存。</td></tr>
               <tr><th scope="row">汇率与币价</th><td>开启自动更新或手动刷新时</td><td>向 ExchangeRate-API 和 CoinGecko 发送公开报价请求，不包含账户余额。</td></tr>
-              <tr><th scope="row">在线助手</th><td>你点发送问题时</td><td>把问题发给所选服务商。能在手机上直接处理的权限提示和改账追问无需重新发送；询问用法时，服务商可查阅内置说明，必要时读取完整说明书，说明书本身不含用户数据。密钥由 Android Keystore 保护。</td></tr>
+              <tr><th scope="row">在线助手</th><td>你点发送问题时</td><td>把问题发给所选服务商。能在手机上直接处理的权限提示和改账追问无需重新发送；询问用法时，服务商可查阅应用内置说明，必要时读取完整说明书，说明书本身不含用户数据。密钥由 Android Keystore 保护。保留记录开启时，本机和在线各保存最近 100 轮，可分开清除。</td></tr>
               <tr><th scope="row">图片整理</th><td>默认在本机识别；你单独同意在线整理后才会发送</td><td>默认在本机识别和整理，可选端侧模型与语音共用一份文件。在线整理只发送经过筛选的商家、商品候选短语，这些短语可能透露消费对象；图片、账本和识别全文不上传。外部分享的图片需在核对页点「在线整理」才会发送。</td></tr>
-              <tr><th scope="row">语音识别包</th><td>点击「下载识别包」或「备用下载」时</td><td>下载线路分别访问魔搭及其文件分发服务、GitHub 及其文件分发服务，两条线路不会自动切换；也可离线导入语音包 ZIP。模型校验后保存在应用私有目录，不随账本导出，可在「设置 → 联网 → 语音识别包」移除。</td></tr>
+              <tr><th scope="row">语音识别包</th><td>点击「下载识别包」或「备用下载」时</td><td>点击「下载识别包」访问魔搭及其文件分发服务，点击「备用下载」访问 GitHub 及其文件分发服务，两条线路不会自动切换；也可离线导入 Ledger 语音包 ZIP。模型校验后保存在应用私有目录，不随账本导出，可在「设置 → 联网 → 语音识别包」移除。</td></tr>
               <tr><th scope="row">本机语音整理</th><td>你主动下载可选 Qwen3 模型时</td><td>连接 Hugging Face 及其文件分发服务，也可选择本地文件。模型只处理本机文字，存放在应用私有目录，可在语音整理或图片整理中移除。</td></tr>
               <tr><th scope="row">在线语音整理</th><td>默认关闭；单独启用后需要整理时</td><td>向指定的服务商及模型发送本次转写文字，可能包含金额、商家及付款方式；不附带录音、历史、截图或账本。问答和整理可使用不同服务，同一接口地址共用本机密钥。</td></tr>
               <tr><th scope="row">电脑助手</th><td>同一可信网络配对连接时</td><td>电脑按手机授权读取汇总或明细。电脑上的第三方助手可能将内容交给其服务商；连接指令含临时凭据，请勿公开发送。</td></tr>
-              <tr><th scope="row">版本检查与更新</th><td>检查版本或点击下载新版时</td><td>查询 GitHub 上所选仓库的公开发布信息，不发送账本。点击下载后从官方 GitHub 仓库及文件分发服务获取 APK，存入应用私有缓存；安装需系统确认。点击国内镜像会复制提取码并在浏览器打开蓝奏云。</td></tr>
+              <tr><th scope="row">版本检查与更新</th><td>开启自动检查或手动检查时；仅点击下载后获取安装包</td><td>只匿名访问 Ledgerlens 的公开 GitHub 仓库 <code>heyeqi516-web/Ledgerlens-App</code> 的发布信息，不发送账本、账号或访问令牌。点击下载后才从该仓库的 GitHub Releases 及其文件分发服务获取符合校验规则的 APK，存入应用私有缓存；安装需系统确认。</td></tr>
             </tbody>
           </table>
         </div>
         <p>品牌资源可能来自完美图标补全计划、GitHub、jsDelivr、Dashboard Icons、selfh.st、应用商店、品牌站点及网站图标服务。品牌和卡组织图片不随安装包分发；卡组织使用公开图标目录，下载时校验文件，不发送卡号。你手动选定并保存的图片可以随账本一起导出。</p>
+        <p>提醒、消息通知、通知样式与自检只在本机处理：包括提前提醒、自动记账通知与合并方式、免打扰时间、测试通知和安卓通知岛 / 超级岛效果。它们不会把账本发送到开发者服务器；能否显示或准时送达，仍取决于设备的通知、精确闹钟和后台运行设置。</p>
 
         <h2 id="permissions">3. 系统权限用来做什么</h2>
         <p>Ledgerlens 只申请完成对应功能需要的 Android 权限。你可以不授予某项权限，只使用不依赖它的功能。</p>
         <ul>
           <li><strong>麦克风：</strong>欢迎页授权不会启动录音，只在你按住说话时录音。安装语音识别包后可离线识别中英文，录音只在内存中处理，不保存或上传；松手停止、上滑取消、离开应用会放弃。不授权也能用键盘输入；输入法自带的听写由所选输入法处理。</li>
           <li><strong>网络与网络状态：</strong>仅用于上面的可选联网功能。是否联网由首次选择或你在设置中的开关决定；在线助手、币价和在线整理都需要另选。</li>
-          <li><strong>通知与系统广播：</strong>发送你设置的提醒，并在设备重启后重新安排。通知权限可以随时在系统设置中关闭。桌面组件默认显示金额，可在「外观 → 桌面组件」关闭金额显示。</li>
+          <li><strong>通知与系统广播：</strong>发送你设置的到期提醒和自动记账通知，并在设备重启后重新安排。精确闹钟用于让提醒按时触发；通知权限（包括系统支持时的提升通知 / 通知岛展示）可随时在系统设置或「设置 → 消息通知」中查看和关闭。桌面组件默认显示金额，可在「外观 → 桌面组件」关闭金额显示。</li>
           <li><strong>通知使用权：</strong>只有开启“支付通知记账”才会用到。Android 会把它作为单独的敏感权限让你确认；应用在本机筛选你已启用的微信、支付宝通知来源，暂存解析出的金额、时间、商家、来源及去重信息。</li>
           <li><strong>生物识别：</strong>只在你启用应用锁或调整相关设置时，用系统身份验证确认是你。启用后会屏蔽截屏、遮住桌面金额，提醒不显示账单内容；锁定策略只保存在本机，与账本导出分离。</li>
           <li><strong>文件、图片与安装更新：</strong>导入、导出和选择图片使用 Android 系统文件选择器。更新包先存入应用私有缓存，安装仍须你在系统界面确认。分享给其他应用的文件由接收方管理。</li>
@@ -168,12 +169,13 @@
           <li><strong>账本助手：</strong>本机问答不联网。在线提问时，先列出这次要发送的内容，你点允许才会发送；授权读取不等于允许修改。在线助手默认只读，开启「修改需批准」后只能提出建议，每次保存或删除仍由你确认。「始终允许读取」可在设置中关闭，仅限当前账本、服务地址与模型；离开助手、切换对话或模式会结束临时授权。</li>
           <li><strong>对话记录：</strong>开启保留记录时，本机和在线各保存最近 100 轮，可分开清除。关闭保留记录会清除已保存的对话，但不会撤回已经发给服务商的内容。</li>
           <li><strong>电脑助手：</strong>只在手机上确认配对后才向电脑提供你授权的汇总或明细。连接指令含临时凭据，不要发到公开渠道；用完后可断开连接。</li>
-          <li><strong>应用锁、提醒与支付通知：</strong>只开启你需要的通知来源；不需要时关闭对应来源，或到系统设置里撤销通知使用权。应用锁、提醒和组件由你自行设置或移除。反馈问题时请使用虚构数据。</li>
+          <li><strong>消息通知与提醒：</strong>在「设置 → 消息通知」可调整提前提醒、自动记账通知与合并方式、免打扰时间和金额等显示项，也可重新安排全部提醒、发送测试通知或运行权限自检。不需要的通知可在系统设置关闭，应用锁、提醒和组件由你自行设置或移除。</li>
+          <li><strong>支付通知：</strong>只开启你需要的通知来源；不需要时关闭对应来源，或到系统设置里撤销通知使用权。建议在反馈问题时使用虚构数据。</li>
         </ul>
 
         <h2 id="data">5. 导出、备份与删除</h2>
         <h3>导出与明文备份</h3>
-        <p>在「设置 → 数据与备份」可以导出明文 JSON 格式的账本备份。备份不包含登录密钥、通知授权状态和本机助手对话；它不包含加密密钥。换机或卸载前，请先把它另存到你信任的位置。</p>
+        <p>在「设置 → 数据与备份」可以导出明文 JSON 格式的账本备份。备份不包含登录密钥、通知授权及本机助手对话，也不包含本机恢复点的加密密钥。换机或卸载前，请先把它另存到你信任的位置。</p>
         <h3>本机恢复点与卸载</h3>
         <p>本机恢复点用 AES-256-GCM 加密后保存在本机，密钥由 Android Keystore 管理。卸载或清除应用数据会丢失密钥，因此本机恢复点不能换机；Android 应用数据备份也已关闭。</p>
         <p>卸载会移除应用私有目录中的数据。已经导出到别处的备份文件、分享给其他应用的文件，以及你在其他设备上保存的副本，不会随卸载自动删除；换用其他账本应用前，也请先确认其导入格式与兼容性。</p>
@@ -181,15 +183,15 @@
         <p>应用内提供了数据与备份设置；你也可以通过 Android 系统设置清除 Ledgerlens 的应用数据，或卸载应用。删除本机数据前，请确认不需要再保留账本。反馈问题时，请使用虚构账本或虚构数据，不要附上真实流水和密钥。</p>
 
         <h2 id="contact">6. 问题与反馈</h2>
-        <p>Ledgerlens 是基于 Ledger v1.1.2 构建的独立安装包，使用独立应用 ID，和上游 Ledger 不是同一安装渠道；能否覆盖旧版取决于安装包签名，更新前请先导出 JSON 备份。如果你对这份说明、应用行为或数据流向有疑问，可以在 <a href="https://github.com/Sierror0908/Ledger/issues" target="_blank" rel="noopener noreferrer">上游项目的 GitHub Issues</a> 查看讨论或提交反馈。</p>
-        <p>提交日志或截图前，请先遮住真实商家、金额、账号、定位、连接指令和 API 密钥。关于本页面所述 1.1.2 版本的规则，也可对照内置的隐私说明、上游隐私说明与 <a href="LICENSE.txt" target="_blank" rel="noopener">AGPL-3.0 许可文本</a>。</p>
+        <p>Ledgerlens 是基于 <a href="https://github.com/Sierror0908/Ledger" target="_blank" rel="noopener noreferrer">Sierror0908/Ledger</a> 开发的独立安装包，沿用独立应用 ID。从 1.1.2 build 40 升级，请先手动安装一次 1.1.3 APK，之后可在「关于 → 检查更新」直接升级；更新前请先导出 JSON 备份。如果你对这份说明、应用行为或数据流向有疑问，可以在 <a href="https://github.com/heyeqi516-web/Ledgerlens-App/issues" target="_blank" rel="noopener noreferrer">Ledgerlens 的 GitHub Issues</a> 查看讨论或提交反馈；也可以查阅 <a href="https://github.com/Sierror0908/Ledger" target="_blank" rel="noopener noreferrer">上游 Ledger 项目</a>。</p>
+        <p>提交日志或截图前，请先遮住真实商家、金额、账号、定位、连接指令和 API 密钥。关于本页面所述 1.1.3 版本的规则，也可对照应用内隐私说明、<a href="https://github.com/heyeqi516-web/Ledgerlens-App/blob/v1.1.3/PRIVACY.md" target="_blank" rel="noopener noreferrer">Ledgerlens 仓库隐私说明</a>与 <a href="LICENSE.txt" target="_blank" rel="noopener">AGPL-3.0 许可文本</a>。</p>
 
         <div class="legal-end">
           <a href="index.html">
             <svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
             返回 Ledgerlens 官网
           </a>
-          <a href="index.html#download">下载 Ledgerlens 1.1.2</a>
+          <a href="index.html#download">下载 Ledgerlens 1.1.3</a>
         </div>
       </article>
     </div>
@@ -204,7 +206,7 @@
             <span>Ledgerlens</span>
           </a>
           <p>一本能翻着看的本地账本。<br>每天一张小票，翻着看账。</p>
-          <span class="footer-version">v1.1.2 · Android 7.0+ · AGPL-3.0-only</span>
+          <span class="footer-version">v1.1.3 · Android 7.0+ · AGPL-3.0-only</span>
         </div>
         <div class="footer-col">
           <h2>这本账</h2>
@@ -216,22 +218,23 @@
         </div>
         <div class="footer-col">
           <h2>带回家</h2>
-          <a href="assets/downloads/Ledgerlens-1.1.2.apk" download>下载 APK</a>
+          <a href="assets/downloads/Ledgerlens-1.1.3.apk" download>下载 APK</a>
           <a href="privacy.html">隐私说明</a>
           <a href="LICENSE.txt" target="_blank" rel="noopener">AGPL-3.0 许可</a>
-          <a href="https://github.com/Sierror0908/Ledger/releases/tag/v1.1.2" target="_blank" rel="noopener noreferrer">GitHub 发布页 ↗</a>
+          <a href="https://github.com/heyeqi516-web/Ledgerlens-App/releases/tag/v1.1.3" target="_blank" rel="noopener noreferrer">GitHub 发布页 ↗</a>
         </div>
         <div class="footer-col">
           <h2>源头</h2>
-          <a href="https://github.com/Sierror0908/Ledger/tree/v1.1.2" target="_blank" rel="noopener noreferrer">Ledger v1.1.2 源码 ↗</a>
-          <a href="https://github.com/Sierror0908/Ledger/blob/v1.1.2/CHANGELOG.md" target="_blank" rel="noopener noreferrer">上游更新记录 ↗</a>
-          <a href="https://github.com/Sierror0908/Ledger/blob/v1.1.2/PRIVACY.md" target="_blank" rel="noopener noreferrer">上游隐私说明 ↗</a>
-          <a href="https://github.com/Sierror0908/Ledger/blob/v1.1.2/NOTICE.md" target="_blank" rel="noopener noreferrer">第三方声明 ↗</a>
+          <a href="https://github.com/heyeqi516-web/Ledgerlens-App/tree/v1.1.3" target="_blank" rel="noopener noreferrer">Ledgerlens v1.1.3 源码 ↗</a>
+          <a href="https://github.com/heyeqi516-web/Ledgerlens-App/blob/v1.1.3/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Ledgerlens 更新记录 ↗</a>
+          <a href="https://github.com/heyeqi516-web/Ledgerlens-App/blob/v1.1.3/PRIVACY.md" target="_blank" rel="noopener noreferrer">Ledgerlens 隐私说明 ↗</a>
+          <a href="https://github.com/heyeqi516-web/Ledgerlens-App/blob/v1.1.3/NOTICE.md" target="_blank" rel="noopener noreferrer">第三方声明 ↗</a>
+          <a href="https://github.com/Sierror0908/Ledger" target="_blank" rel="noopener noreferrer">上游 Ledger 项目 ↗</a>
         </div>
       </div>
 
       <div class="footer-legal">
-        <p>© 2027 Ledgerlens · 基于 Ledger v1.1.2 的 Android 记账本。页面中的金额与账本画面均为应用内示例数据；品牌标识仅用于展示界面，权利归各自权利人所有。</p>
+        <p>© 2027 Ledgerlens · 基于 Sierror0908/Ledger 的开源 Android 记账本，遵循 AGPL-3.0-only。页面中的金额与账本画面均为应用内示例数据；品牌标识仅用于展示界面，权利归各自权利人所有。</p>
         <p>本站不使用统计、广告或第三方字体请求。<a href="#top">回到顶部 ↑</a></p>
       </div>
     </div>

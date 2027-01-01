@@ -1,0 +1,26 @@
+{
+  "name": "Ledgerlens — 每天一张小票，翻着看账。",
+  "short_name": "Ledgerlens",
+  "description": "无需注册、离线可用的 Android 记账本。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5EEE3",
+  "theme_color": "#F5EEE3",
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
